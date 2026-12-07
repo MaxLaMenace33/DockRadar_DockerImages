@@ -42,7 +42,7 @@ concurrency:
 env:
   COPA_VERSION: 0.11.1
   BUILDKIT_IMAGE: moby/buildkit:v0.23.2
-  TRIVY_IMAGE: aquasec/trivy:0.76.1
+  TRIVY_IMAGE: aquasec/trivy:0.77.0
   # Inputs only reach the shell through the environment, never interpolated.
   IMAGE: ${{ inputs.image }}
   PLATFORM: ${{ inputs.platform }}
